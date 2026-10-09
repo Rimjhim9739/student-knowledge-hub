@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Notes</title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            📚 KnowledgeHub
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="notes.html">Notes</a>
+            </li>
+
+            <li>
+                <a href="questions.html">Questions</a>
+            </li>
+
+            <li>
+                <a href="upload.html">Upload</a>
+            </li>
+
+            <li>
+                <a href="login.html">Login</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<section class="page-header">
+
+    <h1>📤 Upload Notes</h1>
+
+    <p>
+        Share your knowledge with other students.
+    </p>
+
+</section>
+
+
+<section class="upload-container">
+
+    <form id="uploadForm">
+
+        <label>
+            Student Name
+        </label>
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Enter your name"
+            required>
+
+
+        <label>
+            Subject
+        </label>
+
+        <select id="subject" required>
+
+            <option value="">
+                Select Subject
+            </option>
+
+            <option>
+                Web Development
+            </option>
+
+            <option>
+                JavaScript
+            </option>
+
+            <option>
+                Database
+            </option>
+
+            <option>
+                Cloud Computing
+            </option>
+
+        </select>
+
+
+        <label>
+            Note Title
+        </label>
+
+        <input
+            type="text"
+            id="title"
+            placeholder="Enter note title"
+            required>
+
+
+        <label>
+            Upload File
+        </label>
+
+        <input
+            type="file"
+            id="file"
+            required>
+
+
+        <button type="submit">
+            Upload Notes
+        </button>
+
+    </form>
+
+
+    <div id="message"></div>
+
+</section>
+
+
+<footer>
+
+    <p>
+        © 2026 Student Knowledge Hub
+    </p>
+
+</footer>
+
+
+<script src="css/js/script.js"></script>
+
+</body>
+
+</html>
