@@ -2,156 +2,19 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Questions</title>
-
-    <link rel="stylesheet"
-          href="css/style.css">
-
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+    <div id="root"></div>
 
-
-<header>
-
-    <nav class="navbar">
-
-        <div class="logo">
-            📚 KnowledgeHub
-        </div>
-
-        <ul class="nav-links">
-
-            <li>
-                <a href="index.html">Home</a>
-            </li>
-
-            <li>
-                <a href="notes.html">Notes</a>
-            </li>
-
-            <li>
-                <a href="questions.html">Questions</a>
-            </li>
-
-            <li>
-                <a href="upload.html">Upload</a>
-            </li>
-
-        </ul>
-
-    </nav>
-
-</header>
-
-
-<section class="page-header">
-
-    <h1>❓ Student Questions</h1>
-
-    <p>
-        Ask your doubts and help others.
-    </p>
-
-</section>
-
-
-<!-- Ask Question -->
-
-<section class="question-form chat-layout">
-
-    <div class="chat-header">
-        <div>
-            <p class="mini-label">Student help desk</p>
-            <h2>Ask your doubt</h2>
-        </div>
-        <div class="welcome-tag">Hi, <span id="welcomeName">Student</span></div>
-    </div>
-
-    <div class="chat-box" id="chatMessages">
-        <div class="message bot">
-            <p>Hello! Ask me anything about your subjects and I’ll help you clear your doubts.</p>
-        </div>
-    </div>
-
-    <div class="chat-input-area">
-        <input type="text" id="chatInput" placeholder="Type your doubt here...">
-        <button id="sendMessageBtn">Send</button>
-    </div>
-
-</section>
-
-
-<section class="question-form quick-question-form">
-    <h2>Quick Question</h2>
-
-    <input type="text" id="studentName" placeholder="Your name">
-    <input type="text" id="questionText" placeholder="Enter your question">
-
-    <button onclick="addQuestion()">Post Question</button>
-</section>
-
-
-<!-- Questions -->
-
-<section id="questionsList"
-         class="questions-container">
-
-
-    <div class="question-card">
-
-        <h3>
-            What is the difference between HTML and CSS?
-        </h3>
-
-        <p>
-            Asked by Rahul
-        </p>
-
-        <button>
-            💬 Answer
-        </button>
-
-    </div>
-
-
-    <div class="question-card">
-
-        <h3>
-            What is MongoDB used for?
-        </h3>
-
-        <p>
-            Asked by Priya
-        </p>
-
-        <button>
-            💬 Answer
-        </button>
-
-    </div>
-
-
-</section>
-
-
-<footer>
-
-    <p>
-        © 2026 Student Knowledge Hub
-    </p>
-
-</footer>
-
-
-<script src="css/js/script.js"></script>
-
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    <script type="text/babel" src="app.js"></script>
 </body>
 
 </html>

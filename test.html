@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Test</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">📚 KnowledgeHub</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="questions.html">Questions</a></li>
+                <li><a href="test.html">Test</a></li>
+                <li><a href="upload.html">Upload</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <h1>🧠 Practice Test</h1>
+        <p>Attempt focused questions to build confidence before exams.</p>
+    </section>
+
+    <section class="test-shell">
+
+        <div class="test-summary">
+            <div class="confidence-box">
+                <p>Confidence score</p>
+                <h2 id="confidenceScore">0%</h2>
+            </div>
+            <div class="summary-text">
+                <h3>Practice smarter</h3>
+                <p>Attempt these previous-year style questions to boost recall and exam confidence.</p>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h3>1. What is the main purpose of semantic HTML?</h3>
+            <div class="test-options">
+                <label><input type="radio" name="q1" value="a"> To make pages faster</label>
+                <label><input type="radio" name="q1" value="b"> To structure content meaningfully</label>
+                <label><input type="radio" name="q1" value="c"> To connect with database</label>
+                <label><input type="radio" name="q1" value="d"> To create animations</label>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h3>2. Which JavaScript feature is used to handle events like click and keypress?</h3>
+            <div class="test-options">
+                <label><input type="radio" name="q2" value="a"> Variables</label>
+                <label><input type="radio" name="q2" value="b"> Functions</label>
+                <label><input type="radio" name="q2" value="c"> Event listeners</label>
+                <label><input type="radio" name="q2" value="d"> Arrays</label>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h3>3. MongoDB stores data in which format?</h3>
+            <div class="test-options">
+                <label><input type="radio" name="q3" value="a"> Tables</label>
+                <label><input type="radio" name="q3" value="b"> Documents</label>
+                <label><input type="radio" name="q3" value="c"> Files</label>
+                <label><input type="radio" name="q3" value="d"> XML tags</label>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <h3>4. Which cloud model provides ready-made software over the internet?</h3>
+            <div class="test-options">
+                <label><input type="radio" name="q4" value="a"> IaaS</label>
+                <label><input type="radio" name="q4" value="b"> PaaS</label>
+                <label><input type="radio" name="q4" value="c"> SaaS</label>
+                <label><input type="radio" name="q4" value="d"> LAN</label>
+            </div>
+        </div>
+
+        <button class="quiz-btn test-btn" onclick="checkTestScore()">Check My Confidence</button>
+        <p id="testResult" class="quiz-result"></p>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Student Knowledge Hub</p>
+    </footer>
+
+    <script src="css/js/script.js"></script>
+</body>
+
+</html>
