@@ -1,29 +1,209 @@
-# Student Knowledge Hub
+🎓 Student Knowledge Hub
 
-## Connect MongoDB Atlas
+A full-stack student learning platform designed to help students access study materials, manage notes, ask questions, and collaborate through an organized digital learning space.
 
-1. Create a free cluster in MongoDB Atlas.
-2. In **Database Access**, create a database user and save its password.
-3. In **Network Access**, allow your current IP address.
-4. Select **Connect → Drivers**, choose Node.js, and copy the connection string.
-5. Copy `.env.example` to `.env`. Replace the username, password, and cluster host in `MONGODB_URI`; keep `studentKnowledgeHub` as the database name. URL-encode special characters in the password.
-6. Set `JWT_SECRET` to a long, random value. Never share or commit `.env`.
-7. Restart the app with `npm run dev`.
-8. Check `http://localhost:3001/api/health`. `database` should be `connected`.
+🌟 About the Project
 
-The development server uses API port `3001` so an existing service on port `3000` does not prevent startup. To choose another development API port, set `DEV_API_PORT` in `.env`; the frontend proxy uses the same value. `npm start` continues to use `PORT` or defaults to `3000`.
+Student Knowledge Hub is a web application that provides a centralized platform for students and administrators to organize academic resources and support collaborative learning.
 
-When Atlas is connected, open **MongoDB Compass**, connect with the same URI, and select the `studentKnowledgeHub` database. The app stores notes in `notes`, questions and their answers in `questions`, registered users in `students`, admin accounts in `admins`, and note comments in `comments`. The server creates starter notes and questions in an empty database.
+The project aims to make educational materials easier to access, manage, and share.
 
-If the health endpoint reports `fallback`, the Atlas connection is not active. Check the URI, database username/password, and Atlas IP access list. Fallback data is held in server memory and does not persist when the server restarts.
+✨ Key Features
 
-## Admin access
+Student Registration and Login: Students can create accounts and securely sign in.
 
-1. Set `JWT_SECRET` to a long, random value so admin sessions remain valid across server restarts.
-2. Open `/admin`. On first use, create the admin account with a name, email, and password of your choice (at least 8 characters).
-3. After the first admin account is created, the page only allows admin sign-in. Admin credentials are stored as password hashes in MongoDB.
-4. To give a teammate their own admin login, sign in at `/admin` and use the **Team access** form on the dashboard. Choose an initial password and share it privately; each admin can then sign in with their own email and password.
+Study Notes: Access, submit, and manage educational notes.
 
-The admin dashboard can add, edit, and remove notes and questions. These management endpoints require a server-issued admin token; signing in as a student does not grant access. Students can still submit notes and questions and participate in likes, answers, and comments.
+Previous Year Questions: Organize and access study resources.
 
-Student accounts can be created from the account page and can sign in later using their email and password. The browser remembers the most recently used name and email, but never the password. If MongoDB is unavailable, accounts are held in server memory and are lost when the server restarts.
+Doubt Resolution: Post questions, view answers, and participate in discussions.
+
+Admin Dashboard: Administrators can add, edit, and remove notes and questions.
+
+Material Uploads: Support for sharing study materials.
+
+Team Access: Separate administrator accounts with individual login credentials.
+
+Likes and Comments: Students can participate in learning discussions.
+
+🛠️ Technology Stack
+
+Technology
+
+Purpose
+
+React
+
+Frontend user interface
+
+JavaScript
+
+Application logic
+
+HTML5
+
+Page structure
+
+CSS3
+
+Styling and responsive design
+
+Node.js
+
+Backend runtime
+
+Express.js
+
+Backend API
+
+MongoDB
+
+Database
+
+Mongoose
+
+Database integration
+
+Vite
+
+Frontend development and build
+
+🚀 Getting Started
+
+Prerequisites
+
+Node.js
+
+npm
+
+MongoDB Atlas account or local MongoDB installation
+
+Installation
+
+1. Clone the repository
+
+git clone https://github.com/Rimjhim9739/student-knowledge-hub.git
+
+2. Open the project folder
+
+cd student-knowledge-hub
+
+3. Install dependencies
+
+npm install
+
+4. Configure environment variables
+
+Copy .env.example to .env.
+
+Add your MongoDB connection string to MONGODB_URI and configure a secure JWT_SECRET.
+
+5. Start the development server
+
+npm run dev
+
+Production Build
+
+Create the production frontend build:
+
+npm run build
+
+Start the application:
+
+npm start
+
+🗄️ Database Configuration
+
+This project supports MongoDB Atlas.
+
+Create a free cluster in MongoDB Atlas.
+
+In Database Access, create a database user.
+
+In Network Access, allow your current IP address.
+
+Select Connect → Drivers, choose Node.js, and copy the connection string.
+
+Add the connection string to MONGODB_URI in your .env file.
+
+Keep studentKnowledgeHub as the database name.
+
+Set JWT_SECRET to a long, random value.
+
+Important: Never commit .env files, passwords, database credentials, or secret keys to GitHub.
+
+Database Collections
+
+The application uses the studentKnowledgeHub database.
+
+The following collections are used:
+
+notes – Study notes
+
+questions – Questions and their answers
+
+students – Registered student accounts
+
+admins – Administrator accounts
+
+comments – Note comments
+
+The server creates starter notes and questions when the database is empty.
+
+Database Health Check
+
+The development API uses port 3001 by default.
+
+Check the database connection at:
+
+http://localhost:3001/api/health
+
+The database status should show connected when Atlas is connected.
+
+If the health endpoint reports fallback, the Atlas connection is not active. Check the connection URI, database username and password, and Atlas IP access list.
+
+Fallback data is held in server memory and does not persist when the server restarts.
+
+The development API port can be changed using DEV_API_PORT in .env. The frontend proxy uses the same value. The production server uses PORT or defaults to 3000.
+
+You can also connect through MongoDB Compass using the same connection URI.
+
+🔐 Admin Access
+
+Set JWT_SECRET to a long, random value so admin sessions remain valid across server restarts.
+
+Open /admin.
+
+On first use, create an administrator account with a name, email, and password of at least 8 characters.
+
+After the first admin account is created, the page allows administrator sign-in.
+
+Use the Team Access form on the dashboard to create separate administrator accounts.
+
+Administrator credentials are stored as password hashes in MongoDB.
+
+The admin dashboard can add, edit, and remove notes and questions. These management endpoints require a server-issued admin token. Student accounts do not receive administrator permissions.
+
+👨‍🎓 Student Accounts
+
+Students can create accounts from the account page.
+
+Registered students can sign in later using their email and password.
+
+The browser remembers the most recently used name and email, but never the password.
+
+If MongoDB is unavailable, accounts are held in server memory and are lost when the server restarts.
+
+🎯 Project Objective
+
+The objective of Student Knowledge Hub is to provide students with a centralized digital learning environment where academic resources, study materials, and questions can be organized and accessed conveniently.
+
+👩‍💻 Developer
+
+Developed by Rimjhim
+
+GitHub: @Rimjhim9739
+
+Project Repository: Student Knowledge Hub
+
+⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
