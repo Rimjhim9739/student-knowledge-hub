@@ -93,8 +93,7 @@ cd student-knowledge-hub
 npm install
 
 4. Configure environment variables
-
-Copy .env.example to .env.
+Create a .env file in the project root directory and add the required environment variables: MONGODB_URI and JWT_SECRET.
 
 Add your MongoDB connection string to MONGODB_URI and configure a secure JWT_SECRET.
 
